@@ -131,7 +131,7 @@ h1, h2, h3,
     border-radius: 10px;
     padding: 14px 10px 12px;
     text-align: center;
-    height: 90px;
+    min-height: 90px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -145,6 +145,7 @@ h1, h2, h3,
     font-family: 'Space Mono', monospace;
 }}
 .mc-value {{
+    overflow-wrap: anywhere;
     font-family: 'Space Mono', monospace;
     font-size: 1.35rem;
     font-weight: 700;
